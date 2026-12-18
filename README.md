@@ -1,4 +1,8 @@
-# Learning Stochastic Transport with Mechanistic Sensitivities
+# Tangent Schrödinger Bridge Matching: Learning Stochastic Transport with Mechanistic Sensitivities
+
+**Accepted at ICLR 2027 (Main Track)**
+
+[Project website](https://jowariak.github.io/Tangent-SBM/) · [Paper / OpenReview](https://openreview.net/forum?id=XSQLI6ufkJ)
 
 Research code for **Tangent Schrödinger Bridge Matching (Tangent-SBM)**.
 The method supervises how learned stochastic transports respond to physical
